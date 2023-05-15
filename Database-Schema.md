@@ -1,1 +1,1 @@
-![Delay Capstone Project](https://github.com/CorbinBullard/Delay/assets/11916151/061c3fa6-7a08-49ac-85d7-6db490633c68)
+![Delay Capstone Project (1)](https://github.com/CorbinBullard/Delay/assets/11916151/6bf9bb52-59c3-4eae-af89-2ef7c7e0b8bf)
