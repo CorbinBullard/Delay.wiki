@@ -42,3 +42,8 @@
 * As a logged in user, I want to be able to see options for managing my listings and orders in an easy to find location in the navigation. 
 * When I create a new listing, I want to see all input fields labeled so I can easily know what to put for my listing.
 * When I enter invalid data on the log-in form I would like the website to inform me of the validations I failed to pass, and repopulate the form
+
+### Reviews
+* When I view a listing, I want to be able to see the reviews of an instrument as well as the average rating for this product
+* When viewing a listing, I want to be able to create my own review as well as leave a star rating for the viewed item.
+* After creating a review I want to ability to remove or edit my review.
