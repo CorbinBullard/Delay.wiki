@@ -11,7 +11,7 @@
 * A logged in user can delete their own listing
 * Any user can view any instrument postings
 
-## 3. Reviews
+## 3. Item Reviews
 * A logged in user can add a single review 
 * A logged in user can edit their own review
 * A logged in user can remove their own review
@@ -21,4 +21,14 @@
 ## 4. Cart
 * A logged in user can add items to their cart
 * A logged in user can remove items from their cart
+
+## 5. Merchant Reviews
+* Whenever a user has purchased an item from a merchant, they are able to leave a review for the buyer
+* A buyer can edit or remove their review once created
+
+# BONUS Features
+* A User can upload Images for a listing using AWS
+
+* A User can change the theme of the site
+
 
